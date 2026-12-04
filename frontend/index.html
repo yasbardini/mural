@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mural na Universidade</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="decor-dots"></div>
+    
+    <header>
+        <div class="icon-building">🏛️</div>
+        <h1>Mural na Universidade</h1>
+        <p>Explorando Informações e Oportunidades</p>
+    </header>
+
+    <main id="app">
+        <!-- Tela de Login -->
+        <section id="login-section" class="card">
+            <h2>Identificação do Estudante</h2>
+            <p>Informe sua matrícula para acessar o mural.</p>
+            <input type="text" id="studentId" placeholder="Ex: 202310045">
+            <button onclick="login()" class="btn-primary">Acessar Mural</button>
+        </section>
+
+        <!-- Dashboard (Oculto inicialmente) -->
+        <section id="dashboard-section" class="hidden">
+            
+            <div class="card bg-green">
+                <h2>Suas Preferências</h2>
+                <p>Quais categorias de publicações você deseja acompanhar?</p>
+                
+                <div class="categories-grid">
+                    <label><input type="checkbox" value="moradia"> Moradia</label>
+                    <label><input type="checkbox" value="itens para doação"> Itens para Doação</label>
+                    <label><input type="checkbox" value="notícias"> Notícias</label>
+                    <label><input type="checkbox" value="eventos"> Eventos</label>
+                    <label><input type="checkbox" value="estágios"> Estágios</label>
+                    <label><input type="checkbox" value="oportunidades em projetos"> Oportunidades em Projetos</label>
+                </div>
+                
+                <button onclick="savePreferences()" class="btn-secondary">Salvar Preferências</button>
+                <div id="save-status"></div>
+            </div>
+
+            <div class="card mural-container">
+                <h2>Seu Mural 📌</h2>
+                <div id="posts-list">
+                    <p class="empty-state">Suas publicações aparecerão aqui.</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
