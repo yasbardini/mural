@@ -14,7 +14,7 @@ Projeto em Node.js, Express, MongoDB e Vanilla JS para a disciplina de Programa�
 ## 2. Disparando Publicações via Linha de Comando (CLI)
 
 Em outro terminal, acesse a pasta `cli` e execute:
-`node linhaComando_2.js moradia "Aluga-se apartamento 2 quartos próximo à UFSC."`
+`node linhaComando.js moradia "Aluga-se apartamento 2 quartos próximo à UFSC."`
 
 ## 3. Testando o Push pelo Smartphone
 
